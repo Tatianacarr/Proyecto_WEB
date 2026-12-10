@@ -1,37 +1,42 @@
-# Aquí Nomás 🏔️
+# Aquí Nomás – Plataforma de Senderismo
 
-**Plataforma web para la promoción de rutas de senderismo en Quito, Ecuador.**
+## 1. Descripción del proyecto
 
-Aquí Nomás es un proyecto orientado a facilitar el acceso a información sobre actividades de senderismo. La plataforma busca permitir que las personas conozcan rutas, sus características y, en futuras etapas, puedan consultar guías turísticos, calendarios, precios y reservas.
+Aquí Nomás es una plataforma web orientada al senderismo en Quito, Ecuador. Su propósito es facilitar el acceso a información sobre rutas de caminata y, en futuras etapas, permitir que los usuarios puedan organizar recorridos y reservar servicios con guías turísticos.
 
-Actualmente, el proyecto incluye el módulo de registro y autenticación de usuarios, desarrollado como parte del Proyecto Integrador S9.
+En esta etapa del proyecto se implementó el módulo de registro, activación de cuentas y autenticación de usuarios.
 
-## 1. Tecnologías utilizadas
+## 2. Objetivo
+
+Desarrollar una plataforma web que facilite la búsqueda de rutas de senderismo en Quito, ofreciendo información general de los lugares y herramientas para gestionar la participación de los usuarios.
+
+## 3. Tecnologías utilizadas
 
 - **Frontend:** React y Vite.
 - **Backend:** Node.js y Express.
 - **Base de datos:** MongoDB.
-- **Modelado de datos:** Mongoose.
-- **Seguridad:** JWT y bcryptjs.
+- **ODM:** Mongoose.
+- **Autenticación:** JSON Web Token (JWT).
+- **Seguridad de contraseñas:** bcrypt.
 - **Validación:** Zod.
 - **Envío de correos:** Nodemailer.
 - **Pruebas:** Postman.
 - **Control de versiones:** Git y GitHub.
 
-## 2. Funcionalidades implementadas
+## 4. Funcionalidades implementadas
 
 - Registro de usuarios.
 - Validación de los datos ingresados.
 - Verificación de correos electrónicos duplicados.
+- Envío de correo electrónico de activación.
+- Activación de cuentas mediante token.
 - Almacenamiento seguro de contraseñas mediante bcrypt.
-- Envío de correo electrónico para activar la cuenta.
-- Activación de cuentas mediante un token de un solo uso.
 - Inicio de sesión con correo y contraseña.
 - Generación y verificación de tokens JWT.
 - Protección de rutas que requieren autenticación.
-- Cierre de sesión eliminando el token almacenado en el navegador.
+- Cierre de sesión.
 
-## 3. Estructura del proyecto
+## 5. Estructura del proyecto
 
 ```text
 Aqui-Nomas-S9-Implementado/
@@ -43,22 +48,23 @@ Aqui-Nomas-S9-Implementado/
 │   │   └── User.js
 │   ├── routes/
 │   │   └── auth.js
-│   ├── .env
-│   ├── .env.example
-│   └── server.js
+│   ├── server.js
+│   ├── package.json
+│   └── .env.example
 │
 ├── public/
-├── src/
-│   ├── components/
-│   │   ├── AuthModal.jsx
-│   │   └── AuthModal.css
-│   ├── context/
-│   │   └── AuthContext.jsx
-│   ├── services/
-│   │   └── authApi.js
-│   ├── App.jsx
-│   └── main.jsx
 │
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── pages/
+│   ├── services/
+│   ├── styles/
+│   ├── utils/
+│   └── App.jsx
+│
+├── .env.example
 ├── .gitignore
 ├── index.html
 ├── package.json
@@ -66,34 +72,31 @@ Aqui-Nomas-S9-Implementado/
 └── vite.config.js
 ```
 
-## 4. Requisitos para la instalación
+## 6. Instalación y configuración
 
-- Node.js 20 o superior.
-- MongoDB local o MongoDB Atlas.
-- Una cuenta de correo electrónico con contraseña de aplicación SMTP.
-- Git.
-
-## 5. Instalación y configuración
-
-### 5.1. Clonar el repositorio
+### 6.1. Clonar el repositorio
 
 ```bash
-git clone URL_DEL_REPOSITORIO
-cd Aqui-Nomas-S9-Implementado
+git clone https://github.com/Tatianacarr/Proyecto_WEB.git
 ```
 
-### 5.2. Instalar dependencias del frontend
+Ingresar a la carpeta:
 
 ```bash
-npm install
+cd Proyecto_WEB
 ```
 
-### 5.3. Configurar el backend
+### 6.2. Configurar el backend
 
 Ingresar a la carpeta del backend:
 
 ```bash
 cd backend
+```
+
+Instalar las dependencias:
+
+```bash
 npm install
 ```
 
@@ -116,7 +119,7 @@ MAIL_FROM="Aquí Nomás <correo@gmail.com>"
 
 **Importante:** El archivo `.env` contiene información privada y no debe subirse a GitHub.
 
-### 5.4. Ejecutar el backend
+### 6.3. Ejecutar el backend
 
 Desde la carpeta `backend`:
 
@@ -136,7 +139,7 @@ Para comprobar su funcionamiento:
 http://localhost:3000/api/health
 ```
 
-### 5.5. Configurar y ejecutar el frontend
+### 6.4. Configurar y ejecutar el frontend
 
 En la raíz del proyecto, crear o actualizar el archivo `.env` con:
 
@@ -144,7 +147,13 @@ En la raíz del proyecto, crear o actualizar el archivo `.env` con:
 VITE_API_URL=http://localhost:3000/api
 ```
 
-Luego ejecutar:
+Luego instalar las dependencias del frontend:
+
+```bash
+npm install
+```
+
+Ejecutar:
 
 ```bash
 npm run dev
@@ -156,7 +165,7 @@ La aplicación estará disponible en:
 http://localhost:5173
 ```
 
-## 6. Endpoints de autenticación
+## 7. Endpoints de autenticación
 
 | Método | Endpoint | Descripción |
 |---|---|---|
@@ -166,7 +175,7 @@ http://localhost:5173
 | GET | `/api/auth/me` | Consulta el usuario autenticado. |
 | GET | `/api/auth/privado` | Comprueba el acceso a una ruta protegida. |
 
-## 7. Seguridad implementada
+## 8. Seguridad implementada
 
 - Las contraseñas se almacenan mediante hash con bcrypt.
 - Se utiliza JWT para autenticar las solicitudes.
@@ -177,7 +186,7 @@ http://localhost:5173
 - Se validan los datos tanto en el frontend como en el backend.
 - Las variables sensibles se mantienen en archivos `.env`.
 
-## 8. Pruebas realizadas
+## 9. Pruebas realizadas
 
 Se realizaron pruebas mediante Postman y la interfaz de la aplicación para comprobar los siguientes escenarios:
 
@@ -196,17 +205,16 @@ Se realizaron pruebas mediante Postman y la interfaz de la aplicación para comp
 13. Acceso a una ruta protegida sin autenticación.
 14. Cierre de sesión.
 
-## 9. Alcance del proyecto
+## 10. Alcance del proyecto
 
 En esta etapa se implementó el módulo de registro, activación de cuentas y autenticación de usuarios.
 
 Como parte de las siguientes etapas se contempla incorporar el catálogo de rutas de senderismo, imágenes y descripciones de los lugares, información sobre las caminatas, guías turísticos, calendarios, precios y reservas.
 
-## 10. Equipo de desarrollo
+## 11. Equipo de desarrollo
 
 Proyecto desarrollado para la asignatura correspondiente al Proyecto Integrador S9.
 
 **Integrantes:** Alisson Quiguango, Karen Lozano y Angui Fierro.
 
 **Institución:** Escuela Politécnica Nacional.
-
