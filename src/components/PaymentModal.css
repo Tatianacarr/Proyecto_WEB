@@ -1,0 +1,97 @@
+.payment-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 500;
+    padding: 1.5rem;
+}
+
+.payment-modal__panel {
+    background: var(--surface-lowest);
+    color: var(--on-surface);
+    border-radius: var(--r-lg);
+    padding: 2.25rem;
+    max-width: 420px;
+    width: 100%;
+    position: relative;
+    box-shadow: var(--shadow-xl);
+}
+
+.payment-modal__close {
+    position: absolute;
+    top: 0.75rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--outline);
+}
+
+.payment-modal__badge {
+    font-size: 0.75rem;
+    color: var(--secondary);
+    background: var(--sec-fixed);
+    padding: 0.3rem 0.6rem;
+    border-radius: var(--r-full);
+    display: inline-block;
+    margin-bottom: 0.75rem;
+}
+
+.payment-modal__title {
+    font-family: var(--font-serif);
+    margin-bottom: 0.25rem;
+}
+
+.payment-modal__evento {
+    color: var(--on-surface-var);
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.payment-modal__form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.payment-modal__form label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--on-surface-var);
+}
+
+.payment-modal__form input {
+    border: 1px solid var(--outline-var);
+    border-radius: var(--r-sm);
+    padding: 0.55rem 0.75rem;
+    font-size: 0.9rem;
+    background: var(--surface);
+    color: var(--on-surface);
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.payment-modal__form input:focus {
+    border-color: var(--primary);
+}
+
+.payment-modal__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+}
+
+.payment-modal__row > div {
+    min-width: 0;
+}
+
+.payment-modal__error {
+    color: #e53935;
+    font-size: 0.8rem;
+    margin: 0;
+}

@@ -1,0 +1,81 @@
+.location-picker {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.location-picker__search {
+    position: relative;
+}
+
+.location-picker__input {
+    border: 1px solid var(--outline-var);
+    border-radius: var(--r-sm);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9375rem;
+    background: var(--bg);
+    color: var(--on-surface);
+    font-family: inherit;
+    outline: none;
+    width: 100%;
+}
+
+.location-picker__input:focus {
+    border-color: var(--primary);
+}
+
+.location-picker__results {
+    position: absolute;
+    z-index: 1100;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface-lowest);
+    border: 1px solid var(--outline-var);
+    border-radius: var(--r-sm);
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: var(--shadow-md);
+    margin-top: 0.25rem;
+}
+
+.location-picker__results li {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+    color: var(--on-surface);
+    border-bottom: 1px solid var(--outline-var);
+}
+
+.location-picker__results li:hover {
+    background: var(--surface-container);
+}
+
+.location-picker__results li:last-child {
+    border-bottom: none;
+}
+
+.location-picker__loading {
+    font-size: 0.75rem;
+    color: var(--outline);
+}
+
+.location-picker__hint {
+    font-size: 0.75rem;
+    color: var(--outline);
+    margin: 0;
+}
+
+.location-picker__coords {
+    font-size: 0.75rem;
+    color: var(--primary);
+    font-weight: 600;
+    margin: 0;
+}
+
+.location-picker__map {
+    width: 100%;
+    border-radius: var(--r);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}

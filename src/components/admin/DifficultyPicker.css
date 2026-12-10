@@ -1,0 +1,17 @@
+.difficulty-picker {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.difficulty-picker__btn {
+    padding: 0.45rem 1rem;
+    border-radius: var(--r-full);
+    border: 2px solid var(--outline-var);
+    background: var(--surface);
+    color: var(--on-surface-var);
+    font-weight: 700;
+    font-size: 0.8125rem;
+    cursor: pointer;
+    transition: all 0.15s;
+}

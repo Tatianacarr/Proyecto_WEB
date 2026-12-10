@@ -1,0 +1,27 @@
+.testimonials-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.testimonials-carousel {
+  padding: 0.5rem 0 1rem;
+}
+
+.testimonials-carousel .swiper-slide {
+  height: auto;
+  padding: 0.25rem;
+}
+
+.testimonials-carousel .testimonial-card {
+  height: 100%;
+}
+
+.testimonials-carousel--reverse { margin-top: 1.5rem; }
+
+.testimonial-rtl-fix { height: 100%; }

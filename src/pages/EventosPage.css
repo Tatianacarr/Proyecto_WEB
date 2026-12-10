@@ -1,0 +1,28 @@
+.eventos-page {
+  padding-block: 3rem 5rem;
+  min-height: 70vh;
+}
+
+.eventos-page__back {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  background: none;
+  border: none;
+  color: var(--on-surface-var);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  padding: 0;
+}
+
+.eventos-page__back:hover {
+  color: var(--primary);
+}
+
+.eventos-page__vacio {
+  color: var(--outline);
+  text-align: center;
+  padding: 3rem 0;
+}

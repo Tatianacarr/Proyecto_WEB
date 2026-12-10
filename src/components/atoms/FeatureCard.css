@@ -1,0 +1,56 @@
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-radius: var(--r-lg);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 30px rgba(255, 255, 255, 0.05);
+  transition: background 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.feature-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 40px rgba(255, 255, 255, 0.12);
+  transform: translateY(-4px);
+}
+
+.feature-card__icon-wrap {
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--r-lg);
+  background: rgba(180, 197, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+}
+
+.feature-card:hover .feature-card__icon-wrap {
+  background: rgba(180, 197, 255, 0.22);
+  transform: translateY(-3px);
+}
+
+.feature-card__icon {
+  font-size: 2rem;
+  color: var(--accent-on-dark);
+}
+
+.feature-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card__desc {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.65;
+}

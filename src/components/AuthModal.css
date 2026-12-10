@@ -1,0 +1,85 @@
+
+.auth-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(117, 104, 151, 0.35);
+  backdrop-filter: blur(7px);
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.auth-modal__panel {
+  background: linear-gradient(145deg, #fffaff, #f5f0ff, #f0f8ff);
+  border: 1px solid #e8dcfa;
+  border-radius: 22px;
+  width: 100%;
+  max-width: 410px;
+  max-height: 92vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 1.5rem 1.8rem;
+  position: relative;
+  box-shadow: 0 15px 45px rgba(126, 105, 166, 0.2);
+}
+
+.auth-modal__tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid #eadff8;
+  margin-bottom: 1rem;
+}
+
+.auth-modal__tab {
+  flex: 1;
+  padding: 0.6rem 0;
+}
+
+.auth-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.auth-modal__label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #716080;
+  margin-bottom: -0.25rem;
+}
+
+.auth-modal__input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e2d7f0;
+  border-radius: 10px;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.9);
+  color: #554967;
+  outline: none;
+}
+
+.auth-modal__submit {
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #b99be8, #a9c8ed);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .auth-modal__panel {
+    max-width: 100%;
+    padding: 1.3rem;
+    max-height: 94vh;
+  }
+}

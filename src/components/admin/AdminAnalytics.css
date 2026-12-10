@@ -1,0 +1,20 @@
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.analytics-card {
+    background: var(--surface);
+    border: 1px solid var(--outline-var);
+    border-radius: var(--r-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.analytics-card h3 {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+    color: var(--on-surface);
+}

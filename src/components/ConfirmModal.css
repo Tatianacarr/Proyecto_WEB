@@ -1,0 +1,62 @@
+.confirm-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 600;
+    padding: 1.5rem;
+}
+
+.confirm-modal__panel {
+    background: var(--surface-lowest);
+    color: var(--on-surface);
+    border-radius: var(--r-lg);
+    padding: 2rem;
+    max-width: 380px;
+    width: 100%;
+    text-align: center;
+    box-shadow: var(--shadow-xl);
+}
+
+.confirm-modal__icon {
+    width: 3rem;
+    height: 3rem;
+    margin-inline: auto;
+    margin-bottom: 1rem;
+    border-radius: var(--r-full);
+    background: var(--error-container);
+    color: #93000a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.confirm-modal__title {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+}
+
+.confirm-modal__msg {
+    color: var(--on-surface-var);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.confirm-modal__actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+}
+
+.confirm-modal__btn-danger {
+    background: #e53935;
+    color: #fff;
+}
+
+.confirm-modal__btn-danger:hover {
+    background: #c62828;
+}
